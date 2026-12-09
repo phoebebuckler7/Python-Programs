@@ -1,4 +1,4 @@
-#Getting the user to input a positive integer
+# Getting the user to input a positive integer, and asking again when they don't, until they finally do
 while True:
     try:
         n = int(input("Enter a positive integer: "))
@@ -11,7 +11,7 @@ while True:
     except ValueError:
             print("Please enter a positive integer.")
 
-#Printing the squares of even numbers until the input
+# Printing the squares of even numbers until the input
 i = 0
 
 while i**2 <= n:
