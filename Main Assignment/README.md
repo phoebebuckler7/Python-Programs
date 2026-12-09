@@ -1,6 +1,7 @@
-# Coursework Submission
+# **Coursework Submission**
 Phoebe Buckler  
 c6009229
-## Assignment Details
-## Submission Files
-## AI Transparency Scale Declaration
+## **Assignment Details**
+Name of Module: Mathematical and Statistical Methods
+## **Submission Files**
+## **AI Transparency Scale Declaration**
